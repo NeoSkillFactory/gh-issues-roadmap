@@ -1,0 +1,50 @@
+[
+  {
+    "number": 10,
+    "title": "Feature A",
+    "body": "blocked by #12",
+    "labels": [{"name": "P1"}],
+    "assignees": [],
+    "milestone": null,
+    "state": "OPEN",
+    "createdAt": "2026-02-01T00:00:00Z",
+    "updatedAt": "2026-02-10T00:00:00Z",
+    "url": "https://github.com/test/repo/issues/10"
+  },
+  {
+    "number": 11,
+    "title": "Feature B",
+    "body": "depends on #10",
+    "labels": [{"name": "P2"}],
+    "assignees": [],
+    "milestone": null,
+    "state": "OPEN",
+    "createdAt": "2026-02-02T00:00:00Z",
+    "updatedAt": "2026-02-11T00:00:00Z",
+    "url": "https://github.com/test/repo/issues/11"
+  },
+  {
+    "number": 12,
+    "title": "Feature C",
+    "body": "depends on #11",
+    "labels": [{"name": "P1"}],
+    "assignees": [],
+    "milestone": null,
+    "state": "OPEN",
+    "createdAt": "2026-02-03T00:00:00Z",
+    "updatedAt": "2026-02-12T00:00:00Z",
+    "url": "https://github.com/test/repo/issues/12"
+  },
+  {
+    "number": 13,
+    "title": "Independent task",
+    "body": "",
+    "labels": [{"name": "priority:low"}],
+    "assignees": [],
+    "milestone": null,
+    "state": "OPEN",
+    "createdAt": "2026-02-04T00:00:00Z",
+    "updatedAt": "2026-02-13T00:00:00Z",
+    "url": "https://github.com/test/repo/issues/13"
+  }
+]

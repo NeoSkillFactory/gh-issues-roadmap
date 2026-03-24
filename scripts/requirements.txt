@@ -1,0 +1,2 @@
+# No external dependencies — stdlib only
+# For running tests: pip install pytest

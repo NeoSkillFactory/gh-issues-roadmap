@@ -1,0 +1,42 @@
+{
+  "owner/repo-a": [
+    {
+      "number": 1,
+      "title": "Core API",
+      "body": "",
+      "labels": [{"name": "P0"}],
+      "assignees": [{"login": "alice"}],
+      "milestone": {"title": "v1.0"},
+      "state": "OPEN",
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-10T00:00:00Z",
+      "url": "https://github.com/owner/repo-a/issues/1"
+    },
+    {
+      "number": 2,
+      "title": "API Docs",
+      "body": "depends on #1",
+      "labels": [{"name": "P2"}],
+      "assignees": [],
+      "milestone": null,
+      "state": "OPEN",
+      "createdAt": "2026-01-02T00:00:00Z",
+      "updatedAt": "2026-01-11T00:00:00Z",
+      "url": "https://github.com/owner/repo-a/issues/2"
+    }
+  ],
+  "owner/repo-b": [
+    {
+      "number": 1,
+      "title": "Frontend app",
+      "body": "blocked by owner/repo-a#1",
+      "labels": [{"name": "priority:high"}],
+      "assignees": [{"login": "bob"}],
+      "milestone": {"title": "v1.0"},
+      "state": "OPEN",
+      "createdAt": "2026-01-03T00:00:00Z",
+      "updatedAt": "2026-01-12T00:00:00Z",
+      "url": "https://github.com/owner/repo-b/issues/1"
+    }
+  ]
+}

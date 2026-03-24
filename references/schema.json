@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["version", "generated_at", "repos", "items", "dependencies", "cycles", "summary"],
+  "properties": {
+    "version": { "const": "1.0.0" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "repos": { "type": "array", "items": { "type": "string" } },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "repo", "number", "title", "state", "priority", "url"],
+        "properties": {
+          "id": { "type": "string" },
+          "repo": { "type": "string" },
+          "number": { "type": "integer" },
+          "title": { "type": "string" },
+          "state": { "enum": ["open", "closed"] },
+          "priority": { "type": ["integer", "null"], "minimum": 0, "maximum": 3 },
+          "priority_label": { "type": ["string", "null"] },
+          "milestone": { "type": ["string", "null"] },
+          "roadmap_tags": { "type": "array", "items": { "type": "string" } },
+          "assignees": { "type": "array", "items": { "type": "string" } },
+          "blocked_by": { "type": "array", "items": { "type": "string" } },
+          "blocks": { "type": "array", "items": { "type": "string" } },
+          "in_cycle": { "type": "boolean", "default": false },
+          "url": { "type": "string" },
+          "created_at": { "type": "string" },
+          "updated_at": { "type": "string" }
+        }
+      }
+    },
+    "dependencies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["from", "to"],
+        "properties": {
+          "from": { "type": "string" },
+          "to": { "type": "string" },
+          "external": { "type": "boolean", "default": false }
+        }
+      }
+    },
+    "cycles": {
+      "type": "array",
+      "items": { "type": "array", "items": { "type": "string" } }
+    },
+    "summary": {
+      "type": "object",
+      "properties": {
+        "total_items": { "type": "integer" },
+        "by_priority": { "type": "object" },
+        "by_milestone": { "type": "object" },
+        "blocked_count": { "type": "integer" },
+        "unblocked_count": { "type": "integer" },
+        "completion_pct": { "type": "number" },
+        "cycle_count": { "type": "integer" }
+      }
+    }
+  }
+}
